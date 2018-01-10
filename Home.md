@@ -17,4 +17,4 @@ A small team, BAT-meta, formed at Brigade Congress in October 2017 to review the
 * Meeting Notes: https://docs.google.com/document/d/1TaMYXyXI0ZxppqWs6rIky5lM9R9oXGXPr7BtJ03yAtM/edit#heading=h.7uijtooouj4f
 
 ## Calendar
-<iframe src="https://calendar.google.com/calendar/embed?src=codeforamerica.org_e4fugvnjpk4b5fvgjfe916sa6g%40group.calendar.google.com&ctz=America%2FNew_York" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>
+`<iframe src="https://calendar.google.com/calendar/embed?src=codeforamerica.org_e4fugvnjpk4b5fvgjfe916sa6g%40group.calendar.google.com&ctz=America%2FNew_York" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>`
